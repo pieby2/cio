@@ -97,7 +97,7 @@ flowchart TD
    ```bash
    cp .env.example .env
    ```
-   Fill in `OPENAI_API_KEY`, `ADZUNA_APP_ID`, and `ADZUNA_APP_KEY` (free keys at [developer.adzuna.com](https://developer.adzuna.com/)).
+   Fill in `GEMINI_API_KEY` (free key at [aistudio.google.com](https://aistudio.google.com/)), `ADZUNA_APP_ID`, and `ADZUNA_APP_KEY` (free keys at [developer.adzuna.com](https://developer.adzuna.com/)). Or set `OPENAI_API_KEY` to use OpenAI.
 
 3. **Run the interactive CLI:**
    ```bash

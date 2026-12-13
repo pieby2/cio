@@ -91,9 +91,15 @@ with st.form("hiring_request_form"):
     submitted = st.form_submit_button("Run Market Scout", type="primary")
 
 if submitted and raw_request.strip():
-    if not os.getenv("OPENAI_API_KEY"):
+    has_llm_key = bool(
+        os.getenv("GOOGLE_API_KEY")
+        or os.getenv("GEMINI_API_KEY")
+        or os.getenv("OPENAI_API_KEY")
+    )
+    if not has_llm_key:
         st.error(
-            "Missing `OPENAI_API_KEY`. Add it to `.env` locally or to **Manage app → Settings → Secrets** on Streamlit Community Cloud."
+            "Missing LLM API key (`GEMINI_API_KEY` / `GOOGLE_API_KEY` or `OPENAI_API_KEY`). "
+            "Add it to `.env` locally or to **Manage app → Settings → Secrets** on Streamlit Community Cloud."
         )
         st.stop()
     thread_id = f"ui-{uuid.uuid4().hex[:8]}"

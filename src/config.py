@@ -21,7 +21,10 @@ def _int_env(name: str, default: int) -> int:
         return default
 
 
-# Models
+# Models & Provider ('auto' prefers Gemini when GOOGLE_API_KEY/GEMINI_API_KEY is set, else OpenAI)
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "auto").strip().lower()
+GEMINI_FAST_MODEL = os.getenv("GEMINI_FAST_MODEL", "gemini-2.5-flash")
+GEMINI_STRONG_MODEL = os.getenv("GEMINI_STRONG_MODEL", "gemini-2.5-pro")
 OPENAI_FAST_MODEL = os.getenv("OPENAI_FAST_MODEL", "gpt-4o-mini")
 OPENAI_STRONG_MODEL = os.getenv("OPENAI_STRONG_MODEL", "gpt-4o")
 

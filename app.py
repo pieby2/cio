@@ -3,8 +3,18 @@
 from __future__ import annotations
 
 import json
+import os
 import uuid
 import streamlit as st
+
+# Bridge Streamlit Community Cloud secrets into os.environ before importing src.*
+try:
+    for _key, _val in st.secrets.items():
+        if isinstance(_val, str) and _key not in os.environ:
+            os.environ[_key] = _val
+except Exception:
+    pass
+
 from langgraph.checkpoint.memory import MemorySaver
 from langgraph.store.memory import InMemoryStore
 from langgraph.types import Command
@@ -81,6 +91,11 @@ with st.form("hiring_request_form"):
     submitted = st.form_submit_button("Run Market Scout", type="primary")
 
 if submitted and raw_request.strip():
+    if not os.getenv("OPENAI_API_KEY"):
+        st.error(
+            "Missing `OPENAI_API_KEY`. Add it to `.env` locally or to **Manage app → Settings → Secrets** on Streamlit Community Cloud."
+        )
+        st.stop()
     thread_id = f"ui-{uuid.uuid4().hex[:8]}"
     st.session_state.thread_id = thread_id
     preferred_curr = None if currency_choice.startswith("Auto") else currency_choice

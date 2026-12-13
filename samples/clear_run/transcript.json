@@ -1,0 +1,207 @@
+{
+  "raw_request": "Data Analyst, Bangalore",
+  "thread_id": "cli-1e3aae19",
+  "user_id": "cli_user",
+  "interrupt_transcript": [],
+  "aggregated_metrics": {
+    "counts": {
+      "raw_fetched": 118,
+      "deduped": 97,
+      "filtered_out_irrelevant": 46,
+      "relevant": 51
+    },
+    "recency": {
+      "within_7d": 15,
+      "within_14d": 36,
+      "within_30d": 51,
+      "older_than_30d": 0,
+      "unknown_date": 0
+    },
+    "top_employers": [
+      {
+        "company": "Eurofins GSC IT DC",
+        "posting_count": 3
+      },
+      {
+        "company": "Smiths Detection",
+        "posting_count": 2
+      },
+      {
+        "company": "Target",
+        "posting_count": 2
+      },
+      {
+        "company": "Euromonitor",
+        "posting_count": 2
+      },
+      {
+        "company": "Amazon",
+        "posting_count": 2
+      },
+      {
+        "company": "India\u2019s first online school",
+        "posting_count": 1
+      },
+      {
+        "company": "ascendion",
+        "posting_count": 1
+      },
+      {
+        "company": "Gururo",
+        "posting_count": 1
+      },
+      {
+        "company": "IBM",
+        "posting_count": 1
+      },
+      {
+        "company": "Fam",
+        "posting_count": 1
+      }
+    ],
+    "unique_named_employers": 45,
+    "compensation": {
+      "sufficient_data": true,
+      "currency": "INR",
+      "period": "annual",
+      "disclosed_count": 3,
+      "disclosed_pct": 5.9,
+      "predicted_only_excluded": 0,
+      "p25": 1275000.0,
+      "median": 1450000.0,
+      "p75": 10325000.0,
+      "min": 1100000.0,
+      "max": 19200000.0,
+      "formatted_p25": "\u20b91,275,000 (~12.8 LPA)",
+      "formatted_median": "\u20b91,450,000 (~14.5 LPA)",
+      "formatted_p75": "\u20b910,325,000 (~103.2 LPA)",
+      "normalization_notes": [
+        "Annualized monthly figures via x12 months (INR)."
+      ]
+    },
+    "top_skills": [
+      {
+        "skill": "Data Analysis",
+        "posting_count": 13,
+        "share_pct": 25.5
+      },
+      {
+        "skill": "Data Analytics",
+        "posting_count": 9,
+        "share_pct": 17.6
+      },
+      {
+        "skill": "Business Intelligence",
+        "posting_count": 8,
+        "share_pct": 15.7
+      },
+      {
+        "skill": "Data Science",
+        "posting_count": 6,
+        "share_pct": 11.8
+      },
+      {
+        "skill": "Data Modeling",
+        "posting_count": 5,
+        "share_pct": 9.8
+      },
+      {
+        "skill": "AI",
+        "posting_count": 4,
+        "share_pct": 7.8
+      },
+      {
+        "skill": "Data Visualization",
+        "posting_count": 4,
+        "share_pct": 7.8
+      },
+      {
+        "skill": "Business Analysis",
+        "posting_count": 4,
+        "share_pct": 7.8
+      },
+      {
+        "skill": "Finance",
+        "posting_count": 4,
+        "share_pct": 7.8
+      },
+      {
+        "skill": "SQL",
+        "posting_count": 3,
+        "share_pct": 5.9
+      },
+      {
+        "skill": "Automation",
+        "posting_count": 3,
+        "share_pct": 5.9
+      },
+      {
+        "skill": "Data Quality",
+        "posting_count": 3,
+        "share_pct": 5.9
+      },
+      {
+        "skill": "Data Management",
+        "posting_count": 3,
+        "share_pct": 5.9
+      },
+      {
+        "skill": "Power BI",
+        "posting_count": 2,
+        "share_pct": 3.9
+      },
+      {
+        "skill": "Data Validation",
+        "posting_count": 2,
+        "share_pct": 3.9
+      }
+    ],
+    "confidence": {
+      "demand": "High",
+      "compensation": "Low",
+      "skills": "High"
+    },
+    "sample_postings": [
+      {
+        "title": "Data Analyst",
+        "company": "Eurofins GSC IT DC",
+        "location": "Bangalore, Karnataka"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "Smiths Detection",
+        "location": "Bangalore, Karnataka"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "India\u2019s first online school",
+        "location": "Bangalore, Karnataka"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "ascendion",
+        "location": "Bangalore, Karnataka"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "Gururo",
+        "location": "Bangalore, Karnataka"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "IBM",
+        "location": "Bangalore, Karnataka"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "Fam",
+        "location": "Bangalore, Karnataka"
+      },
+      {
+        "title": "Data Analyst",
+        "company": "Kyndryl",
+        "location": "Bangalore, Karnataka"
+      }
+    ]
+  }
+}

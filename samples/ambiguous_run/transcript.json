@@ -1,0 +1,217 @@
+{
+  "raw_request": "Engineer, Texas",
+  "thread_id": "cli-fe1bf803",
+  "user_id": "cli_user",
+  "interrupt_transcript": [
+    {
+      "type": "clarification",
+      "questions": [
+        "Which engineering discipline are you hiring for (e.g., Software, Mechanical, Civil, Electrical, Data)?",
+        "Which metro area in Texas should the search target (e.g., Austin, Dallas, Houston), or is this remote/statewide?",
+        "What seniority level is needed (e.g., Junior, Mid, Senior, Staff)?"
+      ],
+      "answer": "Software Engineer in Austin, Texas"
+    }
+  ],
+  "aggregated_metrics": {
+    "counts": {
+      "raw_fetched": 100,
+      "deduped": 96,
+      "filtered_out_irrelevant": 8,
+      "relevant": 88
+    },
+    "recency": {
+      "within_7d": 42,
+      "within_14d": 66,
+      "within_30d": 86,
+      "older_than_30d": 2,
+      "unknown_date": 0
+    },
+    "top_employers": [
+      {
+        "company": "Elastic",
+        "posting_count": 12
+      },
+      {
+        "company": "Oracle Corporation",
+        "posting_count": 5
+      },
+      {
+        "company": "Emerson",
+        "posting_count": 4
+      },
+      {
+        "company": "Charles Schwab",
+        "posting_count": 3
+      },
+      {
+        "company": "Procore",
+        "posting_count": 3
+      },
+      {
+        "company": "IBM",
+        "posting_count": 2
+      },
+      {
+        "company": "Jobot",
+        "posting_count": 2
+      },
+      {
+        "company": "Housecall Pro",
+        "posting_count": 2
+      },
+      {
+        "company": "dbt Labs",
+        "posting_count": 2
+      },
+      {
+        "company": "Apex Systems",
+        "posting_count": 2
+      }
+    ],
+    "unique_named_employers": 54,
+    "compensation": {
+      "sufficient_data": true,
+      "currency": "USD",
+      "period": "annual",
+      "disclosed_count": 16,
+      "disclosed_pct": 18.2,
+      "predicted_only_excluded": 71,
+      "p25": 122000.0,
+      "median": 156100.0,
+      "p75": 174700.0,
+      "min": 90000.0,
+      "max": 230000.0,
+      "formatted_p25": "$122,000",
+      "formatted_median": "$156,100",
+      "formatted_p75": "$174,700",
+      "normalization_notes": [
+        "Excluded outlier salary (~$52,000,000 USD equiv)."
+      ]
+    },
+    "top_skills": [
+      {
+        "skill": "AI",
+        "posting_count": 15,
+        "share_pct": 17.0
+      },
+      {
+        "skill": "Cloud",
+        "posting_count": 8,
+        "share_pct": 9.1
+      },
+      {
+        "skill": "C++",
+        "posting_count": 6,
+        "share_pct": 6.8
+      },
+      {
+        "skill": "SaaS",
+        "posting_count": 6,
+        "share_pct": 6.8
+      },
+      {
+        "skill": "Java",
+        "posting_count": 5,
+        "share_pct": 5.7
+      },
+      {
+        "skill": "Search",
+        "posting_count": 5,
+        "share_pct": 5.7
+      },
+      {
+        "skill": "Cloud-native",
+        "posting_count": 4,
+        "share_pct": 4.5
+      },
+      {
+        "skill": "Linux",
+        "posting_count": 4,
+        "share_pct": 4.5
+      },
+      {
+        "skill": "Python",
+        "posting_count": 4,
+        "share_pct": 4.5
+      },
+      {
+        "skill": "AI Agents",
+        "posting_count": 4,
+        "share_pct": 4.5
+      },
+      {
+        "skill": "Full Stack",
+        "posting_count": 4,
+        "share_pct": 4.5
+      },
+      {
+        "skill": "Cloud Native",
+        "posting_count": 4,
+        "share_pct": 4.5
+      },
+      {
+        "skill": "FinTech",
+        "posting_count": 4,
+        "share_pct": 4.5
+      },
+      {
+        "skill": "Software Architecture",
+        "posting_count": 3,
+        "share_pct": 3.4
+      },
+      {
+        "skill": "Wireless Communications",
+        "posting_count": 3,
+        "share_pct": 3.4
+      }
+    ],
+    "confidence": {
+      "demand": "High",
+      "compensation": "High",
+      "skills": "High"
+    },
+    "sample_postings": [
+      {
+        "title": "Confluent - Staff Software Engineer - Infrastructure",
+        "company": "IBM",
+        "location": "Austin, Travis County"
+      },
+      {
+        "title": "Confluent Senior Software Engineer II, Secure Compute",
+        "company": "IBM",
+        "location": "Austin, Travis County"
+      },
+      {
+        "title": "Software Engineer",
+        "company": "Jobot",
+        "location": "Austin, Travis County"
+      },
+      {
+        "title": "Architect Software Engineer",
+        "company": "Housecall Pro",
+        "location": "Bee Cave, Travis County"
+      },
+      {
+        "title": "Staff Software Engineer",
+        "company": "dbt Labs",
+        "location": "Bee Cave, Travis County"
+      },
+      {
+        "title": "Principal Software Engineer",
+        "company": "Jobot",
+        "location": "Austin, Travis County"
+      },
+      {
+        "title": "Java Software Engineer",
+        "company": "Charles Schwab",
+        "location": "Bee Cave, Travis County"
+      },
+      {
+        "title": "Senior Staff Software Engineer",
+        "company": "Housecall Pro",
+        "location": "Bee Cave, Travis County"
+      }
+    ]
+  }
+}

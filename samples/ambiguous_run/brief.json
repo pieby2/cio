@@ -1,0 +1,66 @@
+{
+  "role": "Software Engineer",
+  "location": "Austin, Texas",
+  "country_code": "us",
+  "currency": "USD",
+  "summary": "Austin software engineer hiring is active, with 88 relevant postings and 42 posted in the last 7 days. Demand is spread across 54 named employers, led by Elastic with 12 postings. Disclosed salaries from 16 postings show a median of $156,100 and a P25-P75 range of $122,000-$174,700.",
+  "insights": [
+    {
+      "category": "Demand & Volume",
+      "finding": "88 relevant Software Engineer postings were identified in the Austin, Texas market; 42 were posted within the last 7 days and 66 within the last 14 days.",
+      "confidence": "High",
+      "evidence_count": 88
+    },
+    {
+      "category": "Compensation",
+      "finding": "Among 16 disclosed-salary postings (18.2% of relevant), annual pay ranges from $90,000 to $230,000, with a median of $156,100 and a P25-P75 band of $122,000-$174,700.",
+      "confidence": "High",
+      "evidence_count": 16
+    },
+    {
+      "category": "Skills",
+      "finding": "AI is the most frequent skill, appearing in 15 postings (17.0%), followed by Cloud in 8 postings (9.1%); C++ and SaaS each appear in 6 postings (6.8%).",
+      "confidence": "High",
+      "evidence_count": 88
+    },
+    {
+      "category": "Competition & Geography",
+      "finding": "54 unique named employers are hiring; Elastic leads with 12 postings, followed by Oracle Corporation (5) and Emerson (4), with top locations concentrated in Travis County including Austin and Bee Cave.",
+      "confidence": "High",
+      "evidence_count": 88
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": "$122,000 - $174,700 (median $156,100)",
+    "top_skills": [
+      "AI",
+      "Cloud",
+      "C++",
+      "SaaS",
+      "Java"
+    ],
+    "ad_strategy_note": "Lead job ads with AI and Cloud terms and include a transparent salary band; only 18.2% of postings currently disclose pay, so visibility can differentiate the role in Travis County."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "88 relevant postings across 54 named employers indicate strong competition for software engineers in Austin."
+  },
+  "run_notes": {
+    "questions_asked": [
+      "Which engineering discipline are you hiring for (e.g., Software, Mechanical, Civil, Electrical, Data)?",
+      "Which metro area in Texas should the search target (e.g., Austin, Dallas, Houston), or is this remote/statewide?",
+      "What seniority level is needed (e.g., Junior, Mid, Senior, Staff)?"
+    ],
+    "answers_given": [
+      "Software Engineer in Austin, Texas"
+    ],
+    "postings_fetched": 100,
+    "postings_deduped": 96,
+    "postings_relevant": 88,
+    "broadening_steps": [],
+    "assumptions": [],
+    "currency_and_salary_notes": "Target currency: USD (annualized). Excluded 71 Adzuna predicted-salary postings from disclosed pay statistics. Excluded outlier salary (~$52,000,000 USD equiv).",
+    "api_warnings": []
+  }
+}

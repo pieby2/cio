@@ -1,0 +1,70 @@
+{
+  "role": "Data Analyst",
+  "location": "Bangalore",
+  "country_code": "in",
+  "currency": "INR",
+  "summary": "Bangalore Data Analyst demand is active: 51 relevant postings were found in the last 30 days, with 15 posted in the last 7 days and 45 named employers represented. Posted skills concentrate on Data Analysis, Data Analytics, and Business Intelligence, while disclosed pay is rare at 3 postings and shows a median of \u20b91,450,000 (~14.5 LPA) but a wide range. Salary transparency is low, so competitive benchmarking should be treated with caution.",
+  "insights": [
+    {
+      "category": "Demand & Volume",
+      "finding": "51 relevant Data Analyst postings in Bangalore were found within the last 30 days; 15 were posted within the last 7 days and 36 within the last 14 days.",
+      "confidence": "High",
+      "evidence_count": 51
+    },
+    {
+      "category": "Compensation",
+      "finding": "Only 3 of 51 relevant postings (5.9%) disclosed salary. Observed annualized pay is P25 \u20b91,275,000 (~12.8 LPA), median \u20b91,450,000 (~14.5 LPA), and P75 \u20b910,325,000 (~103.2 LPA).",
+      "confidence": "Low",
+      "evidence_count": 3
+    },
+    {
+      "category": "Skills",
+      "finding": "Top skills in postings are Data Analysis (13), Data Analytics (9), Business Intelligence (8), Data Science (6), Data Modeling (5), and AI, Data Visualization, Business Analysis, and Finance (4 each).",
+      "confidence": "High",
+      "evidence_count": 51
+    },
+    {
+      "category": "Competition & Geography",
+      "finding": "Demand is fragmented: 45 unique named employers posted the 51 relevant roles. Top employers include Eurofins GSC IT DC (3) and Smiths Detection, Target, Euromonitor, and Amazon (2 each).",
+      "confidence": "High",
+      "evidence_count": 51
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": "\u20b91,275,000 \u2013 \u20b910,325,000 (~12.8 LPA \u2013 ~103.2 LPA); median \u20b91,450,000 (~14.5 LPA) based on 3 disclosed salaries",
+    "top_skills": [
+      "Data Analysis",
+      "Data Analytics",
+      "Business Intelligence",
+      "Data Science",
+      "Data Modeling",
+      "AI",
+      "Data Visualization",
+      "Business Analysis",
+      "Finance",
+      "SQL",
+      "Automation",
+      "Data Quality",
+      "Data Management",
+      "Power BI",
+      "Data Validation"
+    ],
+    "ad_strategy_note": "Only 5.9% of postings disclose salary; given the median around \u20b914.5 LPA but a wide range from only 3 data points, include a transparent salary band in your job ads and lead with Data Analysis, Data Analytics, and Business Intelligence skills to maximize qualified applicant reach."
+  },
+  "hiring_outlook": {
+    "rating": "Competitive",
+    "reason": "51 relevant postings in 30 days across 45 named employers indicate high, fragmented demand, while only 5.9% disclose pay, making market benchmarking harder."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_fetched": 118,
+    "postings_deduped": 97,
+    "postings_relevant": 51,
+    "broadening_steps": [],
+    "assumptions": [],
+    "currency_and_salary_notes": "Target currency: INR (annualized). Excluded 0 Adzuna predicted-salary postings from disclosed pay statistics. Annualized monthly figures via x12 months (INR).",
+    "api_warnings": []
+  }
+}

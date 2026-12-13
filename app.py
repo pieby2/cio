@@ -10,7 +10,7 @@ import streamlit as st
 # Bridge Streamlit Community Cloud secrets into os.environ before importing src.*
 try:
     for _key, _val in st.secrets.items():
-        if isinstance(_val, str) and _key not in os.environ:
+        if isinstance(_val, str) and not os.environ.get(_key):
             os.environ[_key] = _val
 except Exception:
     pass

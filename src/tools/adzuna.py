@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from typing import Annotated, Any
+import os
 import httpx
 from langchain_core.messages import ToolMessage
 from langchain_core.tools import InjectedToolCallId, tool
@@ -91,8 +92,8 @@ def fetch_adzuna_pages(
         )
         return [], warnings, 0
 
-    app_id = config.ADZUNA_APP_ID
-    app_key = config.ADZUNA_APP_KEY
+    app_id = config.ADZUNA_APP_ID or os.getenv("ADZUNA_APP_ID", "")
+    app_key = config.ADZUNA_APP_KEY or os.getenv("ADZUNA_APP_KEY", "")
     if not app_id or not app_key:
         warnings.append(
             "Adzuna API credentials (ADZUNA_APP_ID / ADZUNA_APP_KEY) are not configured."
